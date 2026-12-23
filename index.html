@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover NutriBites - delicious chocolate bars with dry fruits and nuts.">
+  <title>NutriBites | Chocolate with a Crunch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little crunch, a lot of happiness · Discover NutriBites</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NutriBites home"><img src="assets/nutribites-logo.webp" alt="NutriBites logo"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#about">Our Story</a><a href="#products">Products</a><a href="#why-us">Why NutriBites</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search chocolate" aria-label="Search products"></label>
+      <button class="cart-button" id="cartButton" aria-label="Shopping cart">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A happier kind of treat</p>
+        <h1>Good days start<br>with <em>good chocolate.</em></h1>
+        <p class="hero-description">Meet the delicious side of snacking. Smooth chocolate, a lovely nutty crunch and little moments worth sharing.</p>
+        <div class="hero-buttons"><a class="button button-dark" href="#products">Explore chocolates <span>→</span></a><a class="text-link" href="#about">Discover our story</a></div>
+        <div class="hero-note"><span class="note-mark">✳</span><span>Made for your<br><strong>little happy breaks</strong></span></div>
+      </div>
+      <div class="hero-visual"><div class="hero-circle"></div><div class="hero-sticker">A bite<br>of joy <span>♡</span></div><img class="hero-pack" src="assets/chocolate-wrapper.webp" alt="NutriBites Hazelnut Milk Chocolate 50g packet"></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Brand highlights"><div>✦ Made for chocolate lovers</div><div>✦ Nutty little crunch</div><div>✦ Big smiles in every bite</div></section>
+
+    <section class="section about-section" id="about">
+      <div class="about-art"><img src="assets/promo-poster.png" alt="NutriBites chocolate brand promotional artwork"></div>
+      <div class="about-copy"><p class="eyebrow">Hello, chocolate lover!</p><h2>A little joy,<br><em>in every bite.</em></h2><p>NutriBites is a snacking brand created around delicious chocolate bars enriched with dry fruits and nuts. We believe a good snack should bring together a lovely taste, a satisfying crunch and a little happiness.</p><a class="text-link" href="#why-us">What makes us special? →</a></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">Find your favourite</p><h2>Our <em>chocolate</em> picks</h2></div><p>Simple treats for sweet moments.<br>Choose the one that makes you smile.</p></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-name="hazelnut milk chocolate">
+          <div class="product-image product-image-main"><span class="product-tag">Fan favourite</span><img src="assets/chocolate-wrapper.webp" alt="NutriBites Hazelnut Milk Chocolate"></div>
+          <div class="product-info"><div><h3>Hazelnut Milk Chocolate</h3><p>Rich, creamy and nutty</p></div><strong>₹99</strong></div>
+          <button class="add-button" data-product="Hazelnut Milk Chocolate" data-price="99">Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-name="almond crunch chocolate">
+          <div class="product-image almond-art"><span class="product-tag">Crunchy pick</span><div class="art-chocolate">▰<br>▰</div><div class="art-nuts">◉　◉</div><span class="art-caption">ALMOND<br>CRUNCH</span></div>
+          <div class="product-info"><div><h3>Almond Crunch</h3><p>Chocolate with a crisp bite</p></div><strong>₹109</strong></div>
+          <button class="add-button" data-product="Almond Crunch" data-price="109">Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-name="mixed nuts chocolate">
+          <div class="product-image mixed-art"><span class="product-tag">Nutty goodness</span><div class="art-chocolate">▰<br>▰</div><div class="art-nuts">◉　◌　◉</div><span class="art-caption">MIXED<br>NUTS</span></div>
+          <div class="product-info"><div><h3>Mixed Nuts Chocolate</h3><p>A little bit of everything</p></div><strong>₹119</strong></div>
+          <button class="add-button" data-product="Mixed Nuts Chocolate" data-price="119">Add to bag <span>+</span></button>
+        </article>
+      </div>
+      <p class="search-empty" id="searchEmpty" hidden>No matching chocolates found. Try another search.</p>
+      <p class="demo-note">*Product names and prices are sample website content for this design project.</p>
+    </section>
+
+    <section class="promo-band" id="why-us"><div class="promo-content"><p class="eyebrow">The NutriBites feeling</p><h2>Make room for<br><em>something delicious.</em></h2><p>Share a square, enjoy a break, or keep a little treat for later.</p><a href="#products" class="button button-light">Pick your treat <span>→</span></a></div><div class="promo-deco"><span>♡</span><b>CHOCOLATE<br>+ NUTS</b><span>✳</span></div></section>
+
+    <section class="section reasons-section"><div class="section-heading centered"><div><p class="eyebrow">Why you'll love it</p><h2>Little things, <em>big smiles.</em></h2></div></div><div class="reason-grid"><article><span class="reason-icon">✿</span><h3>Nutty goodness</h3><p>A delightful crunch inspired by dry fruits and nuts.</p></article><article><span class="reason-icon">♡</span><h3>Made to share</h3><p>A sweet little treat for friends, family and you.</p></article><article><span class="reason-icon">✦</span><h3>Simply delicious</h3><p>A lovely chocolate moment whenever you need one.</p></article></div></section>
+
+    <section class="newsletter"><div><p class="eyebrow">Stay in the loop</p><h2>A little sweetness<br>in your inbox.</h2></div><form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">Your email address</label><div><input id="newsletterEmail" type="email" placeholder="you@example.com" required><button type="submit">Join us →</button></div><p id="newsletterMessage" class="form-message" aria-live="polite"></p></form></section>
+
+    <section class="section contact-section" id="contact"><div><p class="eyebrow">Say hello</p><h2>We'd love to<br><em>hear from you.</em></h2><p>Have a question or just want to say hello? Send us a message.</p></div><form id="contactForm" class="contact-form"><label>Name<input type="text" name="name" placeholder="Your name" required></label><label>Email<input type="email" name="email" placeholder="Your email" required></label><label>Message<textarea name="message" rows="4" placeholder="Write your message..." required></textarea></label><button class="button button-dark" type="submit">Send message →</button><p id="contactMessage" class="form-message" aria-live="polite"></p></form></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><img src="assets/nutribites-logo.webp" alt="NutriBites logo"><p>A little crunch, a lot of happiness.</p><div class="footer-links"><a href="#home">Home</a><a href="#about">Our Story</a><a href="#products">Products</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>Made with ♡ and chocolate.</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay" hidden></div><aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true"><div class="cart-heading"><h2>Your bag</h2><button id="closeCart" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"><p class="cart-empty">Your bag is waiting for something sweet.</p></div><div class="cart-footer"><div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button id="checkoutButton" class="button button-dark">Continue <span>→</span></button><p class="demo-note">Demo cart only. No payment is collected.</p></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
